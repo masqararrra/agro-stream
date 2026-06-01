@@ -28,6 +28,11 @@ __pycache__/
 # Docker
 .docker/
 
+# Virtual environment
+venv/
+.venv/
+env/
+
 # Distribution
 dist/
 build/
@@ -42,7 +47,6 @@ agrostream_mobile/.pub-cache/
 agrostream_mobile/.flutter-plugins
 agrostream_mobile/.flutter-plugins-dependencies
 agrostream_mobile/.metadata
-agrostream_mobile/pubspec.lock
 
 # Android
 agrostream_mobile/android/.gradle/
