@@ -1,0 +1,75 @@
+# === Sensitive data ===
+red.md
+
+# === Python backend ===
+# Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Docker
+.docker/
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# === Flutter mobile ===
+# Flutter build artifacts
+agrostream_mobile/build/
+agrostream_mobile/.dart_tool/
+agrostream_mobile/.packages
+agrostream_mobile/.pub-cache/
+agrostream_mobile/.flutter-plugins
+agrostream_mobile/.flutter-plugins-dependencies
+agrostream_mobile/.metadata
+agrostream_mobile/pubspec.lock
+
+# Android
+agrostream_mobile/android/.gradle/
+agrostream_mobile/android/local.properties
+agrostream_mobile/android/app/build/
+*.apk
+*.aab
+
+# iOS
+agrostream_mobile/ios/Pods/
+agrostream_mobile/ios/.symlinks/
+agrostream_mobile/ios/Flutter/Flutter.framework
+agrostream_mobile/ios/Flutter/Flutter.podspec
+*.ipa
+
+# macOS
+agrostream_mobile/macos/Pods/
+agrostream_mobile/macos/.symlinks/
+
+# Linux
+agrostream_mobile/linux/flutter/ephemeral/
+
+# Windows
+agrostream_mobile/windows/flutter/ephemeral/
+
+# Web
+agrostream_mobile/web/build/
+
+# Test
+agrostream_mobile/coverage/
